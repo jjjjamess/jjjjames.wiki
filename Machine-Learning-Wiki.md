@@ -3,6 +3,7 @@
 - Presentation: [Slides](https://docs.google.com/presentation/d/12HmKWeB6YVAOXG6FjajXrRGkpeQNRiPkbpzkIsnNi9k/edit?usp=sharing)
 
 - Pick 3 regression data sets
+
   – 1 data set from the previous assignment
 
 [Ames, Iowa Housing Data Set](https://www.openml.org/d/42563)
