@@ -16,3 +16,8 @@ Automated Machine Learning
 - Implementation of a simple search algorithm for automated selection/configuration of machine learning algorithms
 – Comparison with other state of the art approaches
 
+- Implementation of algorithm
+
+1. At least three available machine learning regression algorithms
+2. Most important hyperparameters that should be tuned for each of these algorithms. You can specify for each hyperparameter a reasonable range of possible values
+3. The aim is to find for each data set a solution (the best algorithm/hyperparameters) in the search space that optimizes an evaluation score (e.g., RMSE) 
