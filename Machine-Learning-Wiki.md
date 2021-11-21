@@ -1,9 +1,12 @@
 # Exercise 2 - Regression
 
-- Presentation: [https://docs.google.com/presentation/d/12HmKWeB6YVAOXG6FjajXrRGkpeQNRiPkbpzkIsnNi9k/edit?usp=sharing](https://docs.google.com/presentation/d/12HmKWeB6YVAOXG6FjajXrRGkpeQNRiPkbpzkIsnNi9k/edit?usp=sharing)
+- Presentation: [Slides](https://docs.google.com/presentation/d/12HmKWeB6YVAOXG6FjajXrRGkpeQNRiPkbpzkIsnNi9k/edit?usp=sharing)
 
 - Pick 3 regression data sets
   – 1 data set from the previous assignment
+
+[Ames, Iowa Housing Data Set](https://www.openml.org/d/42563)
+
   – Two data sets from UCI ML Repository, Kaggle… that were
 published after 2019
 
